@@ -1,0 +1,6 @@
+# Only needed to rebuild data/knowledge.json from the Excel file (python manage.py build_kb)
+-r requirements.txt
+pandas
+openpyxl
+# Optional, only for CHATUAP_RETRIEVER=bge (BGE-M3 like the notebook; too large for Vercel):
+# sentence-transformers
